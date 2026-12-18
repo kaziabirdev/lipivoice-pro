@@ -17,4 +17,4 @@ This repository contains the official LipiVoice Pro website (`index.html`), scre
 
 ## Updates
 
-Release notes and update packages are published through the [LipiVoicePro-Updates](https://github.com/trndggamers-ship-it/LipiVoicePro-Updates) repository.
+Release notes and update packages are published through the [LipiVoicePro-Updates](https://github.com/kaziabirdev/LipiVoicePro-Updates) repository.
